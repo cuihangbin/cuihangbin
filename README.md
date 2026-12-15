@@ -22,6 +22,7 @@ I work on LLM inference infrastructure, with a focus on GPU kernels, attention b
 | Project | Contribution | Status |
 | --- | --- | --- |
 | SGLang | Count the unprefilled portion of chunked requests in `total_tokens` routing load. [PR #50088](https://github.com/sgl-project/sglang/pull/50088) · [Development branch](https://github.com/cuihangbin/sglang/tree/fix/dp-total-tokens-chunked-req) · [Reproducible benchmarks](https://github.com/cuihangbin/sglang/tree/a7eaee3e39d831fb97c3fcf360e3c97bfb0d1f39/benchmark/dp_attention_routing). | Merged |
+| vLLM | [#65159 — Fix KV cache load failure recovery in the async scheduler](https://github.com/vllm-project/vllm/pull/65159) (co-author). Identified a rollback bug with multiple batches in flight and [verified token-for-token recovery on H20](https://github.com/vllm-project/vllm/pull/65159#issuecomment-6601686073) with Model Runner V2. | Merged |
 | vLLM | [#71185 — DMTP speculative decoding on Model Runner V2](https://github.com/vllm-project/vllm/pull/71185). Native MTP proposes the first token and DFlash2 drafts the next six in one pass. | Draft |
 | vLLM | [#55732 — SAGE_ATTN backend integration](https://github.com/vllm-project/vllm/pull/55732) | Closed |
 | vLLM | [#52753 — Pin the static FP8 quantization pattern to `group_shape=None`](https://github.com/vllm-project/vllm/pull/52753) | Closed |
