@@ -1,22 +1,21 @@
 # Hi, I'm Hangbin 👋
 
-**AI Infrastructure Engineer** · GPU Kernels · LLM Serving · Self-Improving Systems
+**AI Infra × Multi-Agent × Recursive Self-Improvement** · [中文](https://github.com/cuihangbin/cuihangbin/blob/main/README.zh-CN.md)
 
-I work on LLM inference, from routing requests across replicas to optimizing attention kernels on NVIDIA GPUs.
-
-## Building [RSI-Infra](https://github.com/cuihangbin/RSI-Infra)
+I build inference systems and contribute to SGLang, vLLM and GPU kernels. One question drives my work on [RSI-Infra](https://github.com/cuihangbin/RSI-Infra) — **can agents learn which experiment to run next, and can we verify that the change helps users?**
 
 [![RSI-Infra · Multi-agent optimization for LLM inference](https://raw.githubusercontent.com/cuihangbin/RSI-Infra/main/site/assets/banner.svg)](https://cuihangbin.github.io/RSI-Infra/)
 
-<div align="center">
+## Inference Notes
 
-**[Website](https://cuihangbin.github.io/RSI-Infra/) · [31-second demo](https://cuihangbin.github.io/RSI-Infra/#demo) · [GitHub](https://github.com/cuihangbin/RSI-Infra) · [Benchmark](https://cuihangbin.github.io/RSI-Infra/#benchmark) · [中文介绍](https://cuihangbin.github.io/RSI-Infra/?lang=zh)**
+- **02 · [Five changes missed the latency target. Which pair worked?](https://cuihangbin.github.io/RSI-Infra/notes.html)** In a CPU simulation, gateway routing and kernel selection passed together. Reusing search history moved the winning pair from trial 8 to trial 6. Both runs tested all 14 candidates.
+- **01 · [More accepted tokens, lower throughput on H20](https://cuihangbin.github.io/RSI-Infra/dmtp.html)** In [vLLM #71185](https://github.com/vllm-project/vllm/pull/71185), DMTP delivered 4.90× target-only throughput at concurrency 1 and trailed DFlash2 by 5.4%. Compare the baselines, accuracy and residual ablation.
 
-</div>
+## What I’m testing next
 
-**When does a cache hit cost more time than it saves?** A replica with the right prefix may have a long queue. I built RSI-Infra to test how routing, scheduling, memory budgets and kernel choices interact in SGLang and vLLM.
+Can a strategy learned on one workload find a valid improvement sooner on a fresh workload with the same trial budget? In the [source lab](https://github.com/cuihangbin/RSI-Infra/blob/main/docs/evolution.md), two strategies compete to produce a better patch. A candidate has to pass correctness and latency checks on held-out inputs before its strategy can carry forward.
 
-[Try the two-replica simulation on a laptop](https://github.com/cuihangbin/RSI-Infra#run-a-first-configuration-experiment) or [share a workload](https://github.com/cuihangbin/RSI-Infra/issues/new) where higher cache hit rates increased tail latency.
+[Watch a 31-second kernel replay](https://cuihangbin.github.io/RSI-Infra/#demo) · [Run the simulation](https://github.com/cuihangbin/RSI-Infra#run-a-first-configuration-experiment) · [Share an anonymized workload](https://github.com/cuihangbin/RSI-Infra/issues/new?template=workload.yml)
 
 ## Selected open-source contributions
 
@@ -27,11 +26,7 @@ I work on LLM inference, from routing requests across replicas to optimizing att
 | FlashInfer | [Experimental SM120 CuTe prefill backend for Gated DeltaNet · #6342](https://github.com/flashinfer-ai/flashinfer/pull/6342) |
 | sgl-flash-attn | [Recover SM90 FA3 FP8 paged attention performance at head dimension 256 · #55](https://github.com/sgl-project/sgl-flash-attn/pull/55) · [Integration into sgl-kernel](https://github.com/sgl-project/sgl-flash-attn/commit/a1f7f16c8f23a7eb2775febb265e4e7f275f7f93) |
 
-## Current research
-
-- **Speculative decoding** · Combining native MTP with DFlash2 block drafting in [vLLM #71185](https://github.com/vllm-project/vllm/pull/71185).
-- **Automated kernel optimization** · [Generating and testing RMSNorm kernels](https://github.com/cuihangbin/RSI-Infra/blob/main/docs/evolution.md) against reference outputs on held-out input shapes.
-- **Multi-agent coordination** · [Testing joint changes](https://cuihangbin.github.io/RSI-Infra/#architecture) across four layers to see when a local speedup improves end-to-end serving.
+[Long-context inference · How four GPUs share KV during prefill (14 slides in Chinese)](https://github.com/cuihangbin/cuihangbin/blob/main/docs/deepseek-v4-flash-cp/README.md)
 
 <details>
 <summary>Earlier experiments and development branches</summary>
