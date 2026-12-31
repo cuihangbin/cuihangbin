@@ -4,6 +4,10 @@
 
 I build inference systems and contribute to SGLang, vLLM and GPU kernels. One question drives my work on [RSI-Infra](https://github.com/cuihangbin/RSI-Infra) — **can agents learn which experiment to run next, and can we verify that the change helps users?**
 
+**Contributor to:**
+
+<a href="https://github.com/vllm-project/vllm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-dark.png"><img src="https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-light.png" height="28" alt="vLLM"></picture></a> &nbsp;&nbsp; <a href="https://github.com/sgl-project/sglang"><img src="https://raw.githubusercontent.com/sgl-project/sglang/main/assets/logo.png" height="28" alt="SGLang"></a> &nbsp;&nbsp; <a href="https://github.com/flashinfer-ai/flashinfer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flashinfer-ai/web-data/main/logo/FlashInfer-black-background.png"><img src="https://raw.githubusercontent.com/flashinfer-ai/web-data/main/logo/FlashInfer-white-background.png" height="28" alt="FlashInfer"></picture></a> &nbsp;&nbsp; <a href="https://github.com/sgl-project/sgl-flash-attn"><img src="assets/sgl-flash-attn-label.svg" height="28" alt="sgl-flash-attn"></a>
+
 [![RSI-Infra · Multi-agent optimization for LLM inference](https://raw.githubusercontent.com/cuihangbin/RSI-Infra/main/site/assets/banner.svg)](https://cuihangbin.github.io/RSI-Infra/)
 
 ## Inference Notes

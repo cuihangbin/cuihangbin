@@ -4,6 +4,10 @@
 
 我做大模型推理基础设施，参与 SGLang、vLLM 和 GPU 内核开发。我正在开发 [RSI-Infra](https://github.com/cuihangbin/RSI-Infra)。**智能体能否从上一次实验中学会下一步该测什么？怎样验证这次改动真的让用户更快拿到结果？**
 
+**参与贡献的开源项目**
+
+<a href="https://github.com/vllm-project/vllm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-dark.png"><img src="https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-light.png" height="28" alt="vLLM"></picture></a> &nbsp;&nbsp; <a href="https://github.com/sgl-project/sglang"><img src="https://raw.githubusercontent.com/sgl-project/sglang/main/assets/logo.png" height="28" alt="SGLang"></a> &nbsp;&nbsp; <a href="https://github.com/flashinfer-ai/flashinfer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flashinfer-ai/web-data/main/logo/FlashInfer-black-background.png"><img src="https://raw.githubusercontent.com/flashinfer-ai/web-data/main/logo/FlashInfer-white-background.png" height="28" alt="FlashInfer"></picture></a> &nbsp;&nbsp; <a href="https://github.com/sgl-project/sgl-flash-attn"><img src="assets/sgl-flash-attn-label.svg" height="28" alt="sgl-flash-attn"></a>
+
 [![RSI-Infra · 大模型推理多智能体优化框架](https://raw.githubusercontent.com/cuihangbin/RSI-Infra/main/site/assets/banner.svg)](https://cuihangbin.github.io/RSI-Infra/?lang=zh)
 
 ## 推理实验手记
